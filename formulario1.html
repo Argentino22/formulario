@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+    <form action="destino.js" method="post">
+    <h1>Restaurante Los lunita</h1>
+    <h2>Buenas noches,me podria dar su datos para anotarlo como cliente</h2>
+    <fieldset>
+        <legend>Datos Personales</legend>
+        <label for="nombre">Nombre</label>
+        <input type="text" name="nombre" id="nombre">
+
+        <label for="apellido">Apellido</label>
+        <input type="text" name="apellido" id="apellido">
+    </fieldset>
+
+    <h3>Seleccione la calidad de su experienza en el lugar</h3>
+
+    <label for="tiempo">Seleccionar la calidada de su tiempo aqui</label>
+    <select name="estrellas" id="estrellas">
+        <option value="">Seleccione las estrellas </option>
+        <option value="estrella">⭐</option>
+        <option value="estrella">⭐⭐</option>
+        <option value="estrella">⭐⭐⭐</option>
+        <option value="estralla">⭐⭐⭐⭐</option>
+        <option value="estralla">⭐⭐⭐⭐⭐</option>
+    </select>
+   
+ <h4>Sugerencias que quieras aportar para mejorar el lugar y comodidad del cliente</h4>
+    <FIeldset>
+        <legend>Comentario / Sugerencia / Reclamo</legend>
+        <label for="mensaje">Ingrese la recomendación</label>
+        <textarea name="mensaje" id="mensaje" cols="40" rows="10"></textarea>
+    </FIeldset>
+    
+    <h5>¿Recomendarias el lugar?</h5>
+    <label for="Recomendacion">SI</label>
+    <input type="radio" name="recomendacion" if="recomendacion" value="recomendacion">
+
+    <label for="Recomendacion">NO</label>
+    <input type="radio" name="recomendacion" if="recomendacion" value="recomendacion">
+  
+    <input type="submit" value="Enviar">
+</form>
+</body>
+</html>

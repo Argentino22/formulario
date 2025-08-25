@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+</head>
+
+<body>
+    <h1>Formularios</h1>
+    <h2>input</h2>
+    <p>nos sirve para introducir valores.Es decir, entrada de datos</p>
+    <p>tenemos diferentes input, cada uno depende de cada dato a ingresar.</p>
+    <p><strong>Nombre</strong></p>
+    <p><strong>Apellido</strong></p>
+    <p><strong></strong></p>
+    <p><strong>boton de encendido/apagado</strong></p>
+
+    <p>Tipo de entrada</p>
+    <h3>atributos type</h3>
+    <p>definir el tipo de entrada de datos que vamos a utilizar en el input</p>
+    <ul>
+        <li>text:sirve para agregar texto(breve) ej:nombre,apellido</li>
+    </ul>
+    <form action="destino.js" method="post">
+        <label for="nombre">Ingrese su nombre</label>
+        <input type="text" name="nombre" id="nombre">
+
+        <label for="email">Direccion del email</label>
+        <input type="email" name="email" id="email">
+
+        <label for="clave">Ingrese la clave</label>
+        <input type="password" name="clave" id="clave">
+
+        <label for="edad">Ingrese la edad</label>
+        <input type="number" name="edad" id="edad" min="0" max="100">
+
+        <label for="nacimiento">Fecha de nacimiento</label>
+        <input type="date" name="nacimiento" id="nacimiento">
+
+        <label for="comida">Comida Ñoquis</label>
+        <input type="radio" name="comida" if="comida" value="Ñoquis">
+
+        <label for="comida1">Comida Ceviche</label>
+        <input type="radio" name="comida" if="comida1" value="Ceviche">
+
+        <label for="comida2">Comida Pollo a la crema</label>
+        <input type="radio" name="comida" if="comida2" value="Pollo a la crema">
+
+        <label for="Futbol">Futbol</label>
+        <input type="checkbox" name="futbol" id="futbol">
+
+        <label for="Basquet">Basquet</label>
+        <input type="checkbox" name="Basquet" id="Basquet">
+
+        <label for="color">Paleta de colores</label>
+        <input type="color" name="color" id="color">
+
+        <label for="archivo">Subir un archivo</label>
+        <input type="file" name="archivo" id="archivo">
+
+        <h3>Selector de una lista</h3>
+        <p>Me ayuda a elegir un elemento de una lista de opciones</p>
+
+        <label for="equipos">Seleccionar un equipos</label>
+        <select name="equipos" id="equipos">
+            <option value="">Seleccione un equipo</option>
+            <option value="River">River Plate</option>
+            <option value="Rosario Central">Rosario Central</option>
+        </select>
+        <input type="submit" value="Enviar">
+    </form>
+
+
+    <h2>Organizando los campos</h2>
+    <fieldset>
+        <legend>Datos Personales</legend>
+        <label for="nombre">Ingrese el nombre</label>
+        <input type="text" name="nombre" id="nombre">
+
+        <label for="apellido">Ingrese el apellido</label>
+        <input type="text" name="apellido" id="apellido">
+
+        <fieldset>
+            <legend>Domicilio</legend>
+            <div>
+                <label for="calle">Calle</label>
+                <input type="text" name="nombre" id="calle">
+
+                <label for="puerta">Ingrese N•Puerta</label>
+                <input type="number" name="puerta" id="puerta" min="1">
+            </div>
+            <div>
+                <label for="localidad">Ingrese la ciudad</label>
+                <input type="text" name="ciudad" id="ciudad">
+
+                <label for="provincia">Ingrese la provincia</label>
+                <input type="text" name="provincia" id="provincia">
+            </div>
+        </fieldset>
+    </fieldset>
+<FIeldset>
+    <legend>Comentario / Sugerencia / Reclamo</legend>
+    <label for="mensaje">Escribir el mensaje</label>
+    <textarea name="mensaje" id="mensaje" cols="20" rows="10"></textarea>
+</FIeldset>
+<fieldset>
+    <legend>Gustos personales</legend>
+    <input type="text" placeholder="Ingrese un gusto" name="gustos" id="gustos">
+</fieldset>
+</body>
+</html>
